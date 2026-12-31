@@ -235,6 +235,105 @@ dialog::backdrop{background:#132c2566}#modalTop{border-bottom:1px solid var(--li
  #morefilter{width:24px;padding:0}
 }
 
+
+/* Reading-first library: one continuous workspace, compact filters, clear evidence. */
+@media screen {
+ :root{--ink:#20312f;--sub:#526561;--green:#17624d;--deep:#23463e;--line:#d9e1de;--light:#e8f0ed;--paper:#fff;--top:60px}
+ body{background:#fff;font-size:16px;line-height:1.65}
+ header{background:#fff}
+ .wrap{width:min(1640px,96%)}.bar{gap:22px}
+ .bar h1 a{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:20px;letter-spacing:-.02em}
+ .emblem{width:29px;height:29px;background:transparent;color:var(--green);border:1px solid #b3c9c0;border-radius:4px}
+ .search{background:#f5f7f6;border-radius:5px;height:40px;max-width:800px}
+ .search:focus-within{box-shadow:none;border-color:var(--green)}
+ .workspace{grid-template-columns:218px minmax(0,1fr);gap:28px}
+ aside{background:#fafbf9;padding:16px 13px 12px 0}
+ #sideTop{font-weight:600;padding:2px 8px 10px}
+ .cat-fold{font-size:14px;margin-top:10px;color:#344a43}.cat-btn{border-radius:4px;font-size:14px;min-height:33px}
+ .cat-btn.on{box-shadow:inset 3px 0 var(--green);background:#e5f0e9}
+ .cat-btn small{color:#62756a}
+ main{padding-top:14px}
+ .facetbox{padding:0;background:white;border:0;border-radius:0;border-bottom:1px solid var(--line)}
+ .scopeLine{border-bottom:1px solid #e3e9e5}
+ #nav{height:42px;gap:24px}
+ #nav button{font-size:14px}
+ .chooser{min-height:48px;gap:10px}
+ #genrebar button{font-size:14px;border-radius:4px}
+ #genrebar .on{color:var(--green);background:#e3eee8;font-weight:650}
+ #work,select{border-radius:4px;font-size:14px;height:36px;color:#2d4840}
+ #work{width:180px}
+ #filters{padding-bottom:11px}
+ #titlebar{margin:12px 0 10px}
+ #titlebar h2{font-size:20px;line-height:1.4}
+ .link{font-size:14px}
+ .sheet,#cards>section{background:#fff;border:0;border-radius:0}
+ #cards>section{padding:0;margin-bottom:22px}
+ .sheet.summary{border:0;border-radius:0}
+ .sheet.summary+#cards>section:first-child{border-radius:0}
+ .sheetBody{padding:15px 0 20px}
+ .tabstrip{padding:0;background:#fff;border:0;border-bottom:1px solid var(--line);border-radius:0}
+ .tabs button{border-radius:0;padding:10px 12px}
+ .tabs button.on{background:#f1f6f3}
+ .nameLine h3{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:21px;letter-spacing:0}
+ .sheetTop{margin-bottom:10px}
+ .sheet table{border-radius:0;border:0;table-layout:fixed;font-size:15px;line-height:1.74}
+ th{font-size:14px;color:#304b41;background:#eef2ef;border-bottom:1px solid #a6b8af}
+ td,th{padding:11px 13px}
+ td{border-top:0;border-bottom:1px solid #e2e8e5;color:#263d34}
+ tr:nth-child(even) td{background:#fbfcfb}
+ tr[data-origin]:hover td,tr[data-origin]:focus-visible td{background:#edf5f0}
+ td:first-child{font-weight:650}
+ .scopeNote{background:#fbf6e9;border-left:3px solid #b77935;border-radius:0;padding:8px 12px}
+ .support{border-left:2px solid #d6e3da;background:transparent;padding:6px 12px;font-size:14px;border-radius:0}
+ .tag{font-size:13px;padding:1px 4px;background:transparent;border-radius:2px;color:#526a5d}
+ .verified .tag{background:transparent;color:#176148}.unmarked .tag{background:transparent;color:#686c63}
+ .ai .tag,.tag.warm{background:transparent;color:#97471f}
+ .body{line-height:1.85;font-size:16px}
+ .row h3,.pack h3{font-size:17px}
+ .pack .glyph{background:transparent;width:30px;height:34px;border-radius:0}
+ .square,.itembtn{border-radius:4px}
+ #up{box-shadow:none;border-radius:4px}
+ #menu,dialog{border-radius:6px}
+ #directory .tiles button{border-radius:4px}
+ .sheetButtons .itembtn{font-size:14px}
+ .refList button,.caption,.scopeNote,.subnote{font-size:13px}
+}
+@media screen and (max-width:1240px) and (min-width:881px){
+ .workspace{grid-template-columns:195px minmax(0,1fr);gap:18px}.bar h1{width:195px}
+ #work{width:145px}.bar{gap:15px}
+}
+@media screen and (max-width:880px){
+ :root{--top:61px}.workspace{display:block}.wrap{width:94%}
+ .bar{gap:9px}.bar h1 a{font-size:18px}.search{height:40px}
+ #side{background:#fff}
+ #work{width:145px}
+ .sheetBody{padding:13px 0 18px}
+ #nav{gap:16px}
+}
+@media screen and (max-width:650px){
+ :root{--top:108px}
+ .bar{gap:6px}.bar .search{height:42px}.bar h1 a{font-size:18px}
+ .actions .itembtn,.actions .square{height:40px;width:40px}
+ #nav{height:42px;gap:12px}#nav button,#genrebar button{font-size:14px}
+ #work{width:124px;min-width:110px}
+ .facetbox{padding:0}
+ .sheetTop{align-items:flex-start}
+ .tabs button{font-size:14px;padding:9px 11px}
+ .sheetButtons .itembtn{height:36px}
+ .sheet table{font-size:15px}td,th{padding:9px 8px}
+ .wide td{display:block;position:relative;line-height:1.72;border-bottom:0;padding:7px 6px 7px calc(27% + 12px);min-height:38px;overflow-wrap:anywhere}
+ .wide td:before{position:absolute;left:6px;top:7px;width:25%;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+ .wide td:first-child{display:block;background:#eef3ef;padding:8px 6px}
+ .wide tr.match td:first-child{background:#fff0be}
+ .wide tr{border-bottom:1px solid var(--line);padding-bottom:9px}
+ .row.long .meta{padding-right:104px}.row.long .meta h3{flex-basis:calc(100% + 104px)}
+ .icons .square{width:34px;height:36px}
+ .tag{font-size:12px}.body{font-size:16px}
+ #titlebar h2{font-size:18px}
+ .scopeNote,.caption{font-size:13px}
+ dialog{padding:15px}
+}
+@media (prefers-reduced-motion:reduce){.tabs{scroll-behavior:auto}}
 </style></head>
 <body>
 <header><div class="wrap bar">
